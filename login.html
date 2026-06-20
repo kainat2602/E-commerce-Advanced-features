@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Ecommerce Store</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <span>Welcome to our store!</span>
+    <span>Support | Track Order</span>
+  </div>
+
+  <header class="header">
+    <div class="header__logo">
+      <a href="index.html" style="text-decoration:none; color:#0066cc;">
+        <span>🛒 Brand</span>
+      </a>
+    </div>
+    <div class="header__search">
+      <select class="search-category">
+        <option>All Category</option>
+        <option>Electronics</option>
+        <option>Fashion</option>
+        <option>Home</option>
+      </select>
+      <input type="text" placeholder="Search products...">
+      <button class="search-btn">Search</button>
+    </div>
+    <div class="header__icons">
+      <div class="icon-item">👤 Account</div>
+      <div class="icon-item">❤️ Wishlist</div>
+      <div class="icon-item">🛒 Cart (0)</div>
+    </div>
+  </header>
+
+  <nav class="navbar">
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="#">Menu-Men</a>
+    <a href="#">Help</a>
+  </nav>
+
+  <!-- LOGIN SECTION -->
+  <div class="login-container">
+
+    <div class="login-box">
+
+      <!-- Logo -->
+      <div class="login-logo">
+        <span>🛒</span>
+        <h2>Brand Store</h2>
+        <p>Login to your account</p>
+      </div>
+
+      <!-- Login Form -->
+      <div class="login-form">
+
+        <div class="form-group">
+          <label>📧 Email Address</label>
+          <input type="email" id="email" placeholder="Enter your email">
+          <span class="error-msg" id="emailError"></span>
+        </div>
+
+        <div class="form-group">
+          <label>🔒 Password</label>
+          <div class="password-wrapper">
+            <input type="password" id="password" placeholder="Enter your password">
+            <button class="show-pass" onclick="togglePassword()">👁️</button>
+          </div>
+          <span class="error-msg" id="passError"></span>
+        </div>
+
+        <!-- Password Strength -->
+        <div class="strength-bar">
+          <div class="strength-fill" id="strengthFill"></div>
+        </div>
+        <p class="strength-text" id="strengthText"></p>
+
+        <!-- Remember Me -->
+        <div class="remember-me">
+          <input type="checkbox" id="remember">
+          <label for="remember">Remember Me</label>
+          <a href="#" class="forgot-pass">Forgot Password?</a>
+        </div>
+
+        <!-- Login Button -->
+        <button class="login-btn" onclick="handleLogin()">
+          Login →
+        </button>
+
+        <!-- Divider -->
+        <div class="divider">
+          <span>OR</span>
+        </div>
+
+        <!-- Social Login -->
+        <div class="social-login">
+          <button class="google-btn">
+            🌐 Continue with Google
+          </button>
+          <button class="facebook-btn">
+            📘 Continue with Facebook
+          </button>
+        </div>
+
+        <!-- Register -->
+        <p class="register-link">
+          Don't have an account? 
+          <a href="register.html">Sign Up</a>
+        </p>
+
+      </div>
+    </div>
+
+    <!-- Right Side Image -->
+    <div class="login-image">
+      <img src="https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?w=600" alt="Shopping">
+      <div class="login-image__text">
+        <h3>Shop Anywhere, Anytime!</h3>
+        <p>Best deals on Fashion,Electronics & More!</p>
+      </div>
+    </div>
+
+  </div>
+
+  <footer class="footer">
+    <div class="footer__col">
+      <h4>🛒 Brand</h4>
+      <p>Best electronics store online</p>
+    </div>
+    <div class="footer__col">
+      <h4>Quick Links</h4>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="#">About</a>
+    </div>
+    <div class="footer__col">
+      <h4>Support</h4>
+      <a href="#">Contact Us</a>
+      <a href="#">FAQs</a>
+      <a href="#">Returns</a>
+    </div>
+    <div class="footer__col">
+      <h4>Contact</h4>
+      <p>📧 info@brand.com</p>
+      <p>📞 +1 234 567 890</p>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2026 Brand Store. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Toggle Password
+    function togglePassword() {
+      const pass = document.getElementById('password');
+      pass.type = pass.type === 'password' ? 'text' : 'password';
+    }
+
+    // Password Strength
+    document.getElementById('password').addEventListener('keyup', function() {
+      const val = this.value;
+      const fill = document.getElementById('strengthFill');
+      const text = document.getElementById('strengthText');
+
+      if(val.length === 0) {
+        fill.style.width = '0%';
+        fill.style.background = '';
+        text.innerText = '';
+      } else if(val.length < 4) {
+        fill.style.width = '25%';
+        fill.style.background = '#e74c3c';
+        text.innerText = '❌ Weak';
+        text.style.color = '#e74c3c';
+      } else if(val.length < 7) {
+        fill.style.width = '50%';
+        fill.style.background = '#f39c12';
+        text.innerText = '⚠️ Medium';
+        text.style.color = '#f39c12';
+      } else if(val.length < 10) {
+        fill.style.width = '75%';
+        fill.style.background = '#3498db';
+        text.innerText = '✅ Strong';
+        text.style.color = '#3498db';
+      } else {
+        fill.style.width = '100%';
+        fill.style.background = '#2ecc71';
+        text.innerText = '💪 Very Strong';
+        text.style.color = '#2ecc71';
+      }
+    });
+
+    // Handle Login
+    function handleLogin() {
+      const email = document.getElementById('email').value;
+      const password = document.getElementById('password').value;
+      const emailError = document.getElementById('emailError');
+      const passError = document.getElementById('passError');
+
+      emailError.innerText = '';
+      passError.innerText = '';
+
+      let valid = true;
+
+      if(!email) {
+        emailError.innerText = '⚠️ Email is required!';
+        valid = false;
+      } else if(!email.includes('@')) {
+        emailError.innerText = '⚠️ Invalid email!';
+        valid = false;
+      }
+
+      if(!password) {
+        passError.innerText = '⚠️ Password is required!';
+        valid = false;
+      } else if(password.length < 6) {
+        passError.innerText = '⚠️ Password must be 6+ characters!';
+        valid = false;
+      }
+
+      if(valid) {
+        alert('✅ Login Successful!\nWelcome back!');
+        window.location.href = 'index.html';
+      }
+    }
+  </script>A
+
+</body>
+</html>

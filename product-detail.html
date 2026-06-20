@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Detail - Ecommerce Store</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/product-detail.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <span>Welcome to our store!</span>
+    <span>Support | Track Order</span>
+  </div>
+
+  <header class="header">
+    <div class="header__logo">
+      <span>🛒 Brand</span>
+    </div>
+    <div class="header__search">
+      <select class="search-category">
+        <option>All Category</option>
+        <option>Electronics</option>
+        <option>Fashion</option>
+        <option>Home</option>
+      </select>
+      <input type="text" placeholder="Search products...">
+      <button class="search-btn">Search</button>
+    </div>
+    <div class="header__icons">
+      <div class="icon-item">👤 Account</div>
+      <div class="icon-item">❤️ Wishlist</div>
+      <div class="icon-item">🛒 Cart (0)</div>
+    </div>
+  </header>
+
+  <nav class="navbar">
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="#">Menu-Men</a>
+    <a href="#">Help</a>
+  </nav>
+<div class="breadcrumb">
+  <a href="index.html" style="color:#0066cc; text-decoration:none;">Home</a> &gt;
+  <a href="products.html" style="color:#0066cc; text-decoration:none;">Products</a> &gt;
+  <span class="active">Product</span>
+</div>
+  <div class="product-detail">
+
+    <div class="product-detail__images">
+      <div class="main-image">
+        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400" alt="Headphones" style="width:100%; border-radius:12px;">
+      </div>
+      <div class="thumb-images">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=80" style="width:60px; border-radius:6px;">
+        </div>
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=80" style="width:60px; border-radius:6px;">
+        </div>
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=80" style="width:60px; border-radius:6px;">
+        </div>
+      </div>
+    </div>
+
+    <div class="product-detail__info">
+      <h1>Premium Headphones</h1>
+      <div class="rating">⭐⭐⭐⭐⭐ <span>(128 Reviews)</span></div>
+      <div class="price-section">
+        <span class="current-price">$49.99</span>
+        <span class="old-price">$79.99</span>
+        <span class="discount">-38% OFF</span>
+      </div>
+
+      <p class="description">
+        High quality premium headphones with noise cancellation technology.
+        Crystal clear sound with deep bass. Comfortable over-ear design
+        perfect for long listening sessions.
+      </p>
+
+      <div class="product-options">
+        <label>Select Type:</label>
+        <select class="size-dropdown" id="typeSelect">
+          <option>Wired</option>
+          <option>Wireless</option>
+          <option>Bluetooth</option>
+        </select>
+      </div>
+
+      <div class="product-options">
+        <label>Color:</label>
+        <div class="colors">
+          <span class="color black active"></span>
+          <span class="color white"></span>
+          <span class="color blue"></span>
+        </div>
+      </div>
+
+      <div class="product-options">
+        <label>Quantity:</label>
+         <div class="quantity">
+          <button onclick="changeQty(-1)">−</button>
+          <span id="qty">1</span>
+          <button onclick="changeQty(1)">+</button>
+        </div>
+      </div>
+      <label for="deliveryDate">📅 Select Delivery Date:</label>
+<input type="date" id="deliveryDate">
+      <div class="action-btns">
+        <button class="add-cart-btn">🛒 Add to Cart</button>
+        <button class="buy-now-btn">⚡ Buy Now</button>
+      </div>
+
+      <div class="features">
+        <div class="feature-item">✅ Free Delivery</div>
+        <div class="feature-item">🔄 Easy Returns</div>
+        <div class="feature-item">🛡️ 1 Year Warranty</div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="reviews-section">
+    <h2>Customer Reviews</h2>
+    <div class="review-card">
+      <div class="reviewer">👤 Ahmed Ali</div>
+      <div class="review-stars">⭐⭐⭐⭐⭐</div>
+      <p>Amazing sound quality! Best headphones I have ever used.</p>
+    </div>
+    <div class="review-card">
+      <div class="reviewer">👤 Sara Khan</div>
+      <div class="review-stars">⭐⭐⭐⭐</div>
+      <p>Very comfortable and great battery life. Highly recommended!</p>
+    </div>
+    <div class="review-card">
+      <div class="reviewer">👤 Ali Hassan</div>
+      <div class="review-stars">⭐⭐⭐⭐⭐</div>
+      <p>Perfect for office use. Noise cancellation is excellent!</p>
+    </div>
+  </div>
+
+<div class="related-section">
+  <h2>Related Products</h2>
+  <div class="products__grid">
+  </div>
+</div>
+
+  <footer class="footer">
+    <div class="footer__col">
+      <h4>🛒 Brand</h4>
+      <p>Best electronics store online</p>
+    </div>
+    <div class="footer__col">
+      <h4>Quick Links</h4>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="#">About</a>
+    </div>
+    <div class="footer__col">
+      <h4>Support</h4>
+      <a href="#">Contact Us</a>
+      <a href="#">FAQs</a>
+      <a href="#">Returns</a>
+    </div>
+    <div class="footer__col">
+      <h4>Contact</h4>
+      <p>📧 info@brand.com</p>
+      <p>📞 +1 234 567 890</p>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2026 Brand Store. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/product-detail.js"></script>
+</body>
+</html>
+

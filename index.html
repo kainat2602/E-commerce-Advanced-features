@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ecommerce Store</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <span>Welcome to our store!</span>
+    <span>Support | Track Order</span>
+  </div>
+
+  <header class="header">
+    <div class="header__logo">
+      <span>🛒 Brand</span>
+    </div>
+    <div class="header__search">
+      <select class="search-category">
+        <option>All Category</option>
+        <option>Electronics</option>
+        <option>Fashion</option>
+        <option>Home Appliance</option>
+        <option>Furniture</option>
+      </select>
+      <input type="text" placeholder="Search products...">
+      <button class="search-btn">Search</button>
+    </div>
+    <div class="header__icons">
+      <div class="icon-item">👤 Account</div>
+      <div class="icon-item">❤️ Wishlist</div>
+      <div class="icon-item">🛒 Cart (0)</div>
+    </div>
+  </header>
+
+  <nav class="navbar">
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="#">Menu-Men</a>
+    <a href="#">Help</a>
+  </nav>
+
+  <div class="main-layout">
+    <aside class="sidebar">
+      <h3>All Category</h3>
+      <ul>
+        <li>Accessories</li>
+        <li>Computers</li>
+        <li>Smartphones</li>
+        <li>Headphones</li>
+        <li>Cameras</li>
+        <li>Smart Watch</li>
+        <li>Home Appliance</li>
+        <li>Electronics</li>
+      </ul>
+    </aside>
+
+    <main class="content">
+
+      <section class="hero">
+        <div class="hero__text">
+          <p>Latest trending</p>
+          <h1>Electronic Items</h1>
+          <button class="hero__btn">Learn More</button>
+        </div>
+        <div class="hero__image">
+          <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=300" alt="Hero">
+        </div>
+      </section>
+
+      <div class="banners">
+        <div class="banner banner--orange">
+          <p>Big Sale</p>
+          <h3>Up to 40% Off</h3>
+        </div>
+        <div class="banner banner--blue">
+          <p>New Arrival</p>
+          <h3>Latest Gadgets</h3>
+        </div>
+      </div>
+
+      <!-- FILTER BUTTONS -->
+      <div class="filters">
+        <button class="filter-btn active">All</button>
+        <button class="filter-btn">Electronics</button>
+        <button class="filter-btn">Fashion</button>
+        <button class="filter-btn">Home Appliance</button>
+        <button class="filter-btn">Furniture</button>
+      </div>
+
+      <section class="products">
+        <h2>Latest Electronics</h2>
+        <div class="products__grid">
+
+          <div class="product-card" data-category="Electronics">
+            <img class="product-img" src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=200" alt="Headphones">
+            <h4>Headphones</h4>
+            <p class="price">$49.99</p>
+            <a href="product-detail.html?product=headphones"><button class="buy-btn">Buy Now</button></a>
+          </div>
+
+          <div class="product-card" data-category="Electronics">
+            <img class="product-img" src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=200" alt="Smart Watch">
+            <h4>Smart Watch</h4>
+            <p class="price">$29.99</p>
+            <a href="product-detail.html?product=watch"><button class="buy-btn">Buy Now</button></a>
+          </div>
+
+          <div class="product-card" data-category="Electronics">
+            <img class="product-img" src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=200" alt="Smartphone">
+            <h4>Smartphone</h4>
+            <p class="price">$299.99</p>
+            <a href="product-detail.html?product=phone"><button class="buy-btn">Buy Now</button></a>
+          </div>
+
+          <div class="product-card" data-category="Electronics">
+            <img class="product-img" src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=200" alt="Laptop">
+            <h4>Laptop</h4>
+            <p class="price">$599.99</p>
+            <a href="product-detail.html?product=laptop"><button class="buy-btn">Buy Now</button></a>
+          </div>
+
+          <div class="product-card" data-category="Electronics">
+            <img class="product-img" src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=200" alt="Camera">
+            <h4>Camera</h4>
+            <p class="price">$199.99</p>
+            <a href="product-detail.html?product=camera"><button class="buy-btn">Buy Now</button></a>
+          </div>
+
+          <div class="product-card" data-category="Electronics">
+            <img class="product-img" src="https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=200" alt="Tablet">
+            <h4>Tablet</h4>
+            <p class="price">$349.99</p>
+            <a href="product-detail.html?product=tablet"><button class="buy-btn">Buy Now</button></a>
+          </div>
+
+          <div class="product-card" data-category="Electronics">
+            <img class="product-img" src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=200" alt="Keyboard">
+            <h4>Keyboard</h4>
+            <p class="price">$39.99</p>
+            <a href="product-detail.html?product=keyboard"><button class="buy-btn">Buy Now</button></a>
+          </div>
+
+          <div class="product-card" data-category="Electronics">
+            <img class="product-img" src="https://images.unsplash.com/photo-1461151304267-38535e780c79?w=200" alt="Smart TV">
+            <h4>Smart TV</h4>
+            <p class="price">$499.99</p>
+            <a href="product-detail.html?product=tv"><button class="buy-btn">Buy Now</button></a>
+          </div>
+
+          <div class="product-card" data-category="Electronics">
+            <img class="product-img" src="https://images.unsplash.com/photo-1486401899868-0e435ed85128?w=200" alt="Gaming Console">
+            <h4>Gaming Console</h4>
+            <p class="price">$399.99</p>
+            <a href="product-detail.html?product=gaming"><button class="buy-btn">Buy Now</button></a>
+          </div>
+
+          <div class="product-card" data-category="Electronics">
+            <img class="product-img" src="https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=200" alt="Monitor">
+            <h4>Monitor</h4>
+            <p class="price">$249.99</p>
+            <a href="product-detail.html?product=monitor"><button class="buy-btn">Buy Now</button></a>
+          </div>
+
+          <div class="product-card" data-category="Home Appliance">
+            <img class="product-img" src="https://images.unsplash.com/photo-1570222094114-d054a817e56b?w=200" alt="Juicer">
+            <h4>Juicer</h4>
+            <p class="price">$79.99</p>
+            <a href="product-detail.html?product=juicer"><button class="buy-btn">Buy Now</button></a>
+          </div>
+
+          <div class="product-card" data-category="Home Appliance">
+            <img class="product-img" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=200" alt="Coffee Maker">
+            <h4>Coffee Maker</h4>
+            <p class="price">$89.99</p>
+            <a href="product-detail.html?product=coffee"><button class="buy-btn">Buy Now</button></a>
+          </div>
+
+          <div class="product-card" data-category="Fashion">
+            <img class="product-img" src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=200" alt="Sneakers">
+            <h4>Sneakers</h4>
+            <p class="price">$89.99</p>
+            <a href="product-detail.html?product=sneakers"><button class="buy-btn">Buy Now</button></a>
+          </div>
+
+          <div class="product-card" data-category="Fashion">
+            <img class="product-img" src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=200" alt="Handbag">
+            <h4>Handbag</h4>
+            <p class="price">$69.99</p>
+            <a href="product-detail.html?product=handbag"><button class="buy-btn">Buy Now</button></a>
+          </div>
+
+          <div class="product-card" data-category="Fashion">
+            <img class="product-img" src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=200" alt="T-Shirt">
+            <h4>T-Shirt</h4>
+            <p class="price">$19.99</p>
+            <a href="product-detail.html?product=tshirt"><button class="buy-btn">Buy Now</button></a>
+          </div>
+
+          <div class="product-card" data-category="Fashion">
+            <img class="product-img" src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=200" alt="Jacket">
+            <h4>Jacket</h4>
+            <p class="price">$79.99</p>
+            <a href="product-detail.html?product=jacket"><button class="buy-btn">Buy Now</button></a>
+          </div>
+
+          <div class="product-card" data-category="Furniture">
+            <img class="product-img" src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=200" alt="Sofa">
+            <h4>Sofa</h4>
+            <p class="price">$499.99</p>
+            <a href="product-detail.html?product=sofa"><button class="buy-btn">Buy Now</button></a>
+          </div>
+
+          <div class="product-card" data-category="Furniture">
+            <img class="product-img" src="https://images.unsplash.com/photo-1592078615290-033ee584e267?w=200" alt="Chair">
+            <h4>Chair</h4>
+            <p class="price">$199.99</p>
+            <a href="product-detail.html?product=chair"><button class="buy-btn">Buy Now</button></a>
+          </div>
+
+          <div class="product-card" data-category="Furniture">
+            <img class="product-img" src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=200" alt="Bed">
+            <h4>Bed</h4>
+            <p class="price">$799.99</p>
+            <a href="product-detail.html?product=bed"><button class="buy-btn">Buy Now</button></a>
+          </div>
+
+          <div class="product-card" data-category="Furniture">
+            <img class="product-img" src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=200" alt="Floor Lamp">
+            <h4>Floor Lamp</h4>
+            <p class="price">$89.99</p>
+            <a href="product-detail.html?product=lamp"><button class="buy-btn">Buy Now</button></a>
+          </div>
+
+          <div class="product-card" data-category="Furniture">
+            <img class="product-img" src="https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?w=200" alt="Study Desk">
+            <h4>Study Desk</h4>
+            <p class="price">$249.99</p>
+            <a href="product-detail.html?product=desk"><button class="buy-btn">Buy Now</button></a>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <footer class="footer">
+    <div class="footer__col">
+      <h4>🛒 Brand</h4>
+      <p>Best electronics store online</p>
+    </div>
+    <div class="footer__col">
+      <h4>Quick Links</h4>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="#">About</a>
+    </div>
+    <div class="footer__col">
+      <h4>Support</h4>
+      <a href="#">Contact Us</a>
+      <a href="#">FAQs</a>
+      <a href="#">Returns</a>
+    </div>
+    <div class="footer__col">
+      <h4>Contact</h4>
+      <p>📧 info@brand.com</p>
+      <p>📞 +1 234 567 890</p>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2026 Brand Store. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+  <button id="scrollBtn" onclick="scrollToTop()">⬆️</button>
+<!-- CHAT BUBBLE -->
+<div class="chat-bubble" onclick="toggleChat()">💬</div>
+<div class="chat-box" id="chatBox">
+  <div class="chat-header">💬 Need Help?</div>
+  <div class="chat-body">
+    Hi! 👋 How can we help you today?<br><br>
+    📞 +1 234 567 890<br>
+    📧 info@brand.com
+  </div>
+</div>
+
+<!-- QUICK VIEW MODAL -->
+<div class="quick-view-modal" id="quickViewModal">
+  <div class="quick-view-content">
+    <button class="quick-view-close" onclick="closeQuickView()">×</button>
+    <img id="qvImage" src="" alt="Product">
+    <h3 id="qvName"></h3>
+    <p class="price" id="qvPrice"></p>
+    <button class="buy-btn" onclick="closeQuickView()">View Full Details</button>
+  </div>
+</div>
+<!-- NEWSLETTER POPUP -->
+<div class="newsletter-popup" id="newsletterPopup">
+  <div class="newsletter-box">
+    <button class="newsletter-close" onclick="closeNewsletter()">×</button>
+    <h2>🎁 Get 10% OFF!</h2>
+    <p>Subscribe to our newsletter and get exclusive discounts!</p>
+    <input type="email" placeholder="Enter your email" id="newsletterEmail">
+    <button onclick="subscribeNewsletter()">Subscribe Now</button>
+  </div>
+</div>
+</body>
+</html>

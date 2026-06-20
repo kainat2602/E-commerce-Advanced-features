@@ -1,0 +1,93 @@
+/* ===== PAGE TITLE ===== */
+.page-title {
+  background: #f0f4ff;
+  padding: 16px 60px;
+  border-bottom: 1px solid #ddd;
+}
+
+.page-title h2 {
+  font-size: 24px;
+  color: #0066cc;
+  font-weight: 700;
+}
+
+.page-title p {
+  font-size: 13px;
+  color: #888;
+  margin-top: 4px;
+}
+
+/* ===== FILTER BUTTONS ===== */
+.filters {
+  display: flex;
+  gap: 12px;
+  padding: 20px 60px;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+}
+
+.filter-btn {
+  padding: 8px 20px;
+  border: 2px solid #0066cc;
+  background: #fff;
+  color: #0066cc;
+  border-radius: 20px;
+  font-size: 14px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.filter-btn:hover {
+  background: #0066cc;
+  color: #fff;
+}
+
+.filter-btn.active {
+  background: #0066cc;
+  color: #fff;
+}
+
+/* ===== PRODUCTS PAGE LAYOUT ===== */
+.products-page {
+  display: flex;
+  gap: 20px;
+  padding: 20px 60px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.products-main {
+  flex: 1;
+}
+
+/* ===== PAGINATION ===== */
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 30px;
+  padding: 20px 0;
+}
+
+.page-btn {
+  padding: 8px 16px;
+  border: 2px solid #0066cc;
+  background: #fff;
+  color: #0066cc;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.page-btn:hover {
+  background: #0066cc;
+  color: #fff;
+}
+
+.page-btn.active {
+  background: #0066cc;
+  color: #fff;
+}
